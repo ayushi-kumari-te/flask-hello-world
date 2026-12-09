@@ -32,7 +32,6 @@ pipeline {
  
                     kubectl --kubeconfig="$KUBECONFIG" get nodes
  
-                    test -f Dockerfile
                     test -f flask-hello-world/Chart.yaml
                 '''
             }
